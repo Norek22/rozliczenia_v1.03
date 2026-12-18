@@ -5,7 +5,9 @@
         android:allowBackup="true"
         android:label="@string/app_name"
         android:supportsRtl="true"
-        android:theme="@android:style/Theme.Material.NoActionBar">
+        android:theme="@android:style/Theme.Material.NoActionBar"
+        android:icon="@android:drawable/ic_menu_save"
+>
         <activity
             android:name=".MainActivity"
             android:exported="true">
